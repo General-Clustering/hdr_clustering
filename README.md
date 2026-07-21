@@ -7,7 +7,7 @@ Python implementation of the two clustering algorithms from this repository's pa
 
 Both estimators expose a scikit-learn-like API with `fit`, `fit_predict`, `predict`, `labels_`, `cluster_centers_`, and `n_clusters_`.
 
-![HDR ellipsoid merge rule](docs/figures/hdr_ellipsoid_merge.svg)
+![HDR X-Means and HDR++ Merge on 2D point clouds](docs/figures/hdr_2d_comparison.png)
 
 ## Installation
 
@@ -53,17 +53,34 @@ merge.fit(X)
 new_labels = merge.predict(X[:5])
 ```
 
-## Algorithm Overview
+## 2D Examples
 
-![HDR clustering workflow](docs/figures/algorithm_flow.svg)
+The figure above is generated from a reproducible 2D point-cloud example in:
 
-The shared decision rule is based on an ellipsoidal approximation of each cluster's high-density region. For a cluster with empirical center `mu` and regularized covariance `Sigma`, the HDR ellipsoid is:
+```text
+examples/plot_2d_examples.py
+```
+
+Regenerate the README figures with:
+
+```bash
+pip install -e ".[examples]"
+python examples/plot_2d_examples.py
+```
+
+The example creates overlapping Gaussian clouds, fits both algorithms with the same `kmax` and `confidence`, and draws the final labels, centers, and HDR ellipsoids.
+
+## HDR Merge Rule
+
+Both algorithms use an ellipsoidal approximation of each cluster's high-density region. For a cluster with empirical center `mu` and regularized covariance `Sigma`, the HDR ellipsoid is:
 
 ```text
 (x - mu)^T Sigma^-1 (x - mu) <= chi2.ppf(confidence, d)
 ```
 
-where `d` is the data dimension. If two cluster ellipsoids intersect, the algorithms treat them as part of the same connected HDR component.
+where `d` is the data dimension. If two cluster ellipsoids intersect, the algorithms treat them as part of the same connected HDR component and merge them.
+
+![HDR ellipsoid merge rule](docs/figures/hdr_ellipsoid_merge.svg)
 
 ### HDR X-Means
 

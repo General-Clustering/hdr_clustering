@@ -4,6 +4,6 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .venv/
+.matplotlib-cache/
 build/
 dist/
-

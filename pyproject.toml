@@ -36,9 +36,13 @@ dependencies = [
 dev = [
   "build>=1.2",
   "hatchling>=1.25",
+  "matplotlib>=3.8",
   "pytest>=8.0",
   "ruff>=0.6",
   "twine>=5.0",
+]
+examples = [
+  "matplotlib>=3.8",
 ]
 
 [tool.hatch.build.targets.wheel]
