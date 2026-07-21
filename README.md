@@ -7,7 +7,7 @@ Python implementation of the two clustering algorithms from this repository's pa
 
 Both estimators expose a scikit-learn-like API with `fit`, `fit_predict`, `predict`, `labels_`, `cluster_centers_`, and `n_clusters_`.
 
-![HDR X-Means and HDR++ Merge on 2D point clouds](docs/figures/hdr_2d_comparison.png)
+![HDR X-Means on a 3-cluster 2D point cloud](docs/figures/hdr_x_means_3_clusters.png)
 
 ## Installation
 
@@ -68,7 +68,7 @@ pip install -e ".[examples]"
 python examples/plot_2d_examples.py
 ```
 
-The example creates overlapping Gaussian clouds, fits both algorithms with the same `kmax` and `confidence`, and draws the final labels, centers, and HDR ellipsoids.
+The example creates three Gaussian point clouds, fits **HDR X-Means**, and draws the final labels, centers, and HDR ellipsoids.
 
 ## HDR Merge Rule
 
