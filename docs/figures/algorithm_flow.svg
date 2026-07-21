@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">HDR clustering workflow</title>
+  <desc id="desc">Workflow from initial partition, to HDR ellipsoids, to intersection graph, to final clusters.</desc>
+  <rect width="900" height="300" fill="#fbfbf8"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(42 56)">
+      <rect width="160" height="150" fill="#fff" stroke="#d6d6cf"/>
+      <text x="80" y="28" text-anchor="middle" font-size="16" fill="#222">Initial partition</text>
+      <circle cx="56" cy="83" r="24" fill="#2477b3" opacity="0.25" stroke="#2477b3"/>
+      <circle cx="101" cy="91" r="26" fill="#d94f35" opacity="0.25" stroke="#d94f35"/>
+      <circle cx="82" cy="124" r="22" fill="#257f5c" opacity="0.25" stroke="#257f5c"/>
+    </g>
+    <line x1="222" y1="131" x2="300" y2="131" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+    <g transform="translate(320 56)">
+      <rect width="160" height="150" fill="#fff" stroke="#d6d6cf"/>
+      <text x="80" y="28" text-anchor="middle" font-size="16" fill="#222">HDR ellipsoids</text>
+      <ellipse cx="63" cy="91" rx="48" ry="29" fill="none" stroke="#2477b3" stroke-width="3"/>
+      <ellipse cx="105" cy="91" rx="49" ry="30" fill="none" stroke="#d94f35" stroke-width="3"/>
+      <ellipse cx="85" cy="125" rx="42" ry="25" fill="none" stroke="#257f5c" stroke-width="3"/>
+    </g>
+    <line x1="500" y1="131" x2="578" y2="131" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+    <g transform="translate(598 56)">
+      <rect width="160" height="150" fill="#fff" stroke="#d6d6cf"/>
+      <text x="80" y="28" text-anchor="middle" font-size="16" fill="#222">Intersection graph</text>
+      <circle cx="54" cy="105" r="14" fill="#2477b3"/><circle cx="106" cy="82" r="14" fill="#d94f35"/><circle cx="101" cy="132" r="14" fill="#257f5c"/>
+      <line x1="66" y1="100" x2="94" y2="87" stroke="#333" stroke-width="3"/>
+      <line x1="105" y1="96" x2="102" y2="118" stroke="#333" stroke-width="3"/>
+    </g>
+    <line x1="758" y1="131" x2="824" y2="131" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="824" y="136" font-size="16" fill="#222">merge components</text>
+  </g>
+</svg>
+

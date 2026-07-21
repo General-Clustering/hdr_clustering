@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+  <title id="title">HDR ellipsoid merge rule</title>
+  <desc id="desc">Two cluster clouds with high-density ellipsoids. Intersecting ellipsoids are merged.</desc>
+  <rect width="900" height="420" fill="#fbfbf8"/>
+  <g transform="translate(70 55)">
+    <rect x="0" y="0" width="320" height="290" fill="#ffffff" stroke="#d9d9d2"/>
+    <text x="0" y="-18" font-family="Arial, sans-serif" font-size="18" fill="#222">Before HDR merge</text>
+    <g fill="#2477b3" opacity="0.75">
+      <circle cx="95" cy="135" r="5"/><circle cx="112" cy="114" r="5"/><circle cx="125" cy="148" r="5"/><circle cx="82" cy="158" r="5"/><circle cx="138" cy="128" r="5"/><circle cx="110" cy="175" r="5"/><circle cx="145" cy="165" r="5"/>
+    </g>
+    <g fill="#d94f35" opacity="0.75">
+      <circle cx="185" cy="142" r="5"/><circle cx="203" cy="118" r="5"/><circle cx="217" cy="154" r="5"/><circle cx="174" cy="174" r="5"/><circle cx="238" cy="132" r="5"/><circle cx="222" cy="185" r="5"/><circle cx="198" cy="168" r="5"/>
+    </g>
+    <ellipse cx="118" cy="145" rx="83" ry="56" transform="rotate(-16 118 145)" fill="none" stroke="#2477b3" stroke-width="3"/>
+    <ellipse cx="205" cy="151" rx="84" ry="58" transform="rotate(14 205 151)" fill="none" stroke="#d94f35" stroke-width="3"/>
+    <path d="M160 112 C178 135 174 166 156 187" stroke="#222" stroke-width="2" stroke-dasharray="5 6" fill="none"/>
+    <text x="62" y="262" font-family="Arial, sans-serif" font-size="14" fill="#444">Intersecting HDR ellipsoids</text>
+  </g>
+  <g transform="translate(510 55)">
+    <rect x="0" y="0" width="320" height="290" fill="#ffffff" stroke="#d9d9d2"/>
+    <text x="0" y="-18" font-family="Arial, sans-serif" font-size="18" fill="#222">After merge</text>
+    <g fill="#257f5c" opacity="0.75">
+      <circle cx="95" cy="135" r="5"/><circle cx="112" cy="114" r="5"/><circle cx="125" cy="148" r="5"/><circle cx="82" cy="158" r="5"/><circle cx="138" cy="128" r="5"/><circle cx="110" cy="175" r="5"/><circle cx="145" cy="165" r="5"/>
+      <circle cx="185" cy="142" r="5"/><circle cx="203" cy="118" r="5"/><circle cx="217" cy="154" r="5"/><circle cx="174" cy="174" r="5"/><circle cx="238" cy="132" r="5"/><circle cx="222" cy="185" r="5"/><circle cx="198" cy="168" r="5"/>
+    </g>
+    <ellipse cx="163" cy="150" rx="142" ry="74" transform="rotate(2 163 150)" fill="none" stroke="#257f5c" stroke-width="3"/>
+    <text x="68" y="262" font-family="Arial, sans-serif" font-size="14" fill="#444">One connected HDR component</text>
+  </g>
+  <path d="M424 195 L476 195" stroke="#222" stroke-width="3"/>
+  <path d="M476 195 L461 184 M476 195 L461 206" stroke="#222" stroke-width="3" fill="none"/>
+</svg>
+
