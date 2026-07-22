@@ -4,13 +4,13 @@ build-backend = "hatchling.build"
 
 [project]
 name = "hdr-clustering"
-version = "0.1.0"
+version = "0.1.1"
 description = "HDR X-Means and HDR++ Merge clustering algorithms based on high-density-region ellipsoid intersections."
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
 authors = [
-  { name = "HDR Clustering authors" }
+  { name = "Hugo J. Bello" }
 ]
 keywords = ["clustering", "hdr", "x-means", "k-means", "ellipsoids"]
 classifiers = [
@@ -44,6 +44,11 @@ dev = [
 examples = [
   "matplotlib>=3.8",
 ]
+
+[project.urls]
+Homepage = "https://github.com/General-Clustering/hdr_clustering"
+Repository = "https://github.com/General-Clustering/hdr_clustering"
+Issues = "https://github.com/General-Clustering/hdr_clustering/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/hdr_clustering"]

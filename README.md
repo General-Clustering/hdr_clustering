@@ -1,5 +1,12 @@
 # HDR Clustering
 
+[![PyPI version](https://img.shields.io/pypi/v/hdr-clustering.svg)](https://pypi.org/project/hdr-clustering/)
+[![Python versions](https://img.shields.io/pypi/pyversions/hdr-clustering.svg)](https://pypi.org/project/hdr-clustering/)
+
+Author: **Hugo J. Bello**
+
+Repository: <https://github.com/General-Clustering/hdr_clustering>
+
 Python implementation of the two clustering algorithms from this repository's paper:
 
 - **HDR X-Means**: starts from an upper bound `kmax`, fits k-means, and reduces the number of clusters when their high-density-region ellipsoids intersect.
@@ -7,11 +14,11 @@ Python implementation of the two clustering algorithms from this repository's pa
 
 Both estimators expose a scikit-learn-like API with `fit`, `fit_predict`, `predict`, `labels_`, `cluster_centers_`, and `n_clusters_`.
 
-![HDR X-Means on a 3-cluster 2D point cloud](docs/figures/hdr_x_means_3_clusters.png)
+![HDR X-Means on a 3-cluster 2D point cloud](https://raw.githubusercontent.com/General-Clustering/hdr_clustering/main/docs/figures/hdr_x_means_3_clusters.png)
 
 ## Installation
 
-From PyPI, once published:
+From PyPI:
 
 ```bash
 pip install hdr-clustering
@@ -80,7 +87,7 @@ Both algorithms use an ellipsoidal approximation of each cluster's high-density 
 
 where `d` is the data dimension. If two cluster ellipsoids intersect, the algorithms treat them as part of the same connected HDR component and merge them.
 
-![HDR ellipsoid merge rule](docs/figures/hdr_ellipsoid_merge.svg)
+![HDR ellipsoid merge rule](https://raw.githubusercontent.com/General-Clustering/hdr_clustering/main/docs/figures/hdr_ellipsoid_merge.svg)
 
 ### HDR X-Means
 
@@ -178,16 +185,27 @@ from hdr_clustering.hdr_plus_plus_merge import HDRPlusPlusMerge
 
 ## Publishing
 
-Build the distribution:
+Build and upload with the helper script:
 
 ```bash
-python -m build
+scripts/publish_pypi.sh
 ```
 
-Upload to PyPI:
+The script asks for the PyPI API token without echoing it in the terminal, bumps the patch version, rebuilds `dist/`, runs `twine check`, and uploads the wheel and source distribution.
+
+To publish to TestPyPI instead:
 
 ```bash
-python -m twine upload dist/*
+scripts/publish_pypi.sh testpypi
 ```
 
-Before publishing, update the package metadata in `pyproject.toml`, especially the author name and, if you want them shown on PyPI, the GitHub project URLs.
+Version bump options:
+
+```bash
+scripts/publish_pypi.sh pypi patch
+scripts/publish_pypi.sh pypi minor
+scripts/publish_pypi.sh pypi major
+scripts/publish_pypi.sh pypi none
+```
+
+The package metadata already points to the GitHub repository and author information.
