@@ -7,7 +7,7 @@ Author: **Hugo J. Bello**
 
 Repository: <https://github.com/General-Clustering/hdr_clustering>
 
-Python implementation of the two clustering algorithms from this repository's paper:
+Python implementation of the clustering algorithms introduced in **Automatic Cluster Discovery via High-Density Regions**:
 
 - **HDR X-Means**: starts from an upper bound `kmax`, fits k-means, and reduces the number of clusters when their high-density-region ellipsoids intersect.
 - **HDR++ Merge**: uses k-means++ seeding to create an initial partition, then merges connected components of intersecting HDR ellipsoids.
@@ -15,6 +15,10 @@ Python implementation of the two clustering algorithms from this repository's pa
 Both estimators expose a scikit-learn-like API with `fit`, `fit_predict`, `predict`, `labels_`, `cluster_centers_`, and `n_clusters_`.
 
 ![HDR X-Means on a 3-cluster 2D point cloud](https://github.com/General-Clustering/hdr_clustering/blob/main/docs/figures/hdr_x_means_3_clusters.png?raw=true)
+
+## Reference
+
+Hugo J. Bello, Domingo Gómez Pérez, and Steven Van Vaerenbergh. **Automatic Cluster Discovery via High-Density Regions**.
 
 ## Installation
 
