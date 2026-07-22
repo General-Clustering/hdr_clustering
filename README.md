@@ -14,7 +14,7 @@ Python implementation of the two clustering algorithms from this repository's pa
 
 Both estimators expose a scikit-learn-like API with `fit`, `fit_predict`, `predict`, `labels_`, `cluster_centers_`, and `n_clusters_`.
 
-![HDR X-Means on a 3-cluster 2D point cloud](https://raw.githubusercontent.com/General-Clustering/hdr_clustering/main/docs/figures/hdr_x_means_3_clusters.png)
+![HDR X-Means on a 3-cluster 2D point cloud](https://raw.githubusercontent.com/General-Clustering/hdr_clustering/6d9213861f06d11e4c579eb8d65dc7019e9cdcb7/docs/figures/hdr_x_means_3_clusters.png)
 
 ## Installation
 
@@ -87,7 +87,7 @@ Both algorithms use an ellipsoidal approximation of each cluster's high-density 
 
 where `d` is the data dimension. If two cluster ellipsoids intersect, the algorithms treat them as part of the same connected HDR component and merge them.
 
-![HDR ellipsoid merge rule](https://raw.githubusercontent.com/General-Clustering/hdr_clustering/main/docs/figures/hdr_ellipsoid_merge.svg)
+![HDR ellipsoid merge rule](https://raw.githubusercontent.com/General-Clustering/hdr_clustering/6d9213861f06d11e4c579eb8d65dc7019e9cdcb7/docs/figures/hdr_ellipsoid_merge.svg)
 
 ### HDR X-Means
 
