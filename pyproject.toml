@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "hdr-clustering"
-version = "0.1.1"
+version = "0.1.2"
 description = "HDR X-Means and HDR++ Merge clustering algorithms based on high-density-region ellipsoid intersections."
 readme = "README.md"
 requires-python = ">=3.9"
