@@ -1,6 +1,6 @@
 # HDR Clustering
 
-[![PyPI version](https://img.shields.io/pypi/v/hdr-clustering.svg)](https://pypi.org/project/hdr-clustering/)
+[![PyPI version](https://img.shields.io/badge/PyPI-v0.1.2-blue.svg)](https://pypi.org/project/hdr-clustering/)
 [![Python versions](https://img.shields.io/pypi/pyversions/hdr-clustering.svg)](https://pypi.org/project/hdr-clustering/)
 
 Author: **Hugo J. Bello**
